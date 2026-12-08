@@ -20,6 +20,11 @@
 <meta property="og:image:alt" content="Le porte-clés Karimonaute dans un ciel étoilé">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://picascience.github.io/Karimonaute/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Karimonaute","image":"https://picascience.github.io/Karimonaute/karimonaute.webp","description":"Porte-clés astronaute ours, visière façon lune, 7 cm, mousqueton en métal.","brand":{"@type":"Brand","name":"Karimonaute"},
+"offers":{"@type":"Offer","url":"https://picascience.github.io/Karimonaute/","price":"12.90","priceCurrency":"EUR","availability":"https://schema.org/InStock",
+"shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"3.00","currency":"EUR"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"FR"}}}}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
@@ -61,6 +66,7 @@ h1,h2,h3{margin:0;font-weight:600;text-wrap:balance}
 #heroTop p{margin:10px 0 0;font:italic 400 clamp(17px,4vw,22px) "Fraunces",serif;color:var(--soft)}
 #heroBot{position:absolute;left:0;right:0;bottom:calc(4.5vh + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:12px;opacity:0;pointer-events:none}
 #heroBot .price{font:600 28px/1 "Fraunces",serif}
+#heroBot .reas{margin:0;font-size:13px;color:var(--soft);text-shadow:0 1px 12px rgba(2,6,23,.9)}
 #heroBot .price s{font:400 16px "Inter";color:var(--soft);margin-left:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;border:0;background:linear-gradient(180deg,#f3f5b4,#d9dd6e);color:#14140a;font:600 17px "Inter",sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 0 0 1px rgba(255,255,255,.4) inset,0 10px 40px rgba(233,236,142,.28);transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(255,255,255,.5) inset,0 14px 50px rgba(233,236,142,.4)}
@@ -79,7 +85,7 @@ h1,h2,h3{margin:0;font-weight:600;text-wrap:balance}
     <div id="hint">défile<i></i></div>
     <a id="skip" href="#commander">Voir le porte-clés · 12,90 €</a>
     <div id="heroTop"><h1>KARIM<span>O</span>NAUTE</h1><p>La lune, dans ta poche.</p></div>
-    <div id="heroBot"><div class="price">12,90 €</div><a class="btn" href="#commander">Commander le mien</a></div>
+    <div id="heroBot"><div class="price">12,90 €</div><a class="btn" href="#commander">Commander le mien</a><p class="reas">Envoi postal 3 € · rien à payer sur le site</p></div>
   </div>
 </section>
 
@@ -104,12 +110,61 @@ h1,h2,h3{margin:0;font-weight:600;text-wrap:balance}
 </section>
 
 <style>
+#taille{background:rgba(2,6,23,.88);padding-top:0}
+.scale{margin:36px auto 0;max-width:640px;background:var(--glass);border:1px solid var(--line);border-radius:28px;padding:clamp(14px,3vw,28px);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.scale svg{display:block;width:100%;height:auto;overflow:visible}
+.scale text{font-family:"Inter",sans-serif;fill:var(--soft)}
+.scale .lab{font-size:5px}
+.scale .lab b,.scale .big{fill:var(--ink);font-weight:600}
+.scale .tick{font-size:3.4px;fill:rgba(169,184,224,.7)}
+.scale-note{max-width:640px;margin:14px auto 0;text-align:center;color:var(--soft);font-size:14px}
+</style>
+<section class="band" id="taille">
+  <div class="wrap">
+    <p class="kicker">Taille réelle</p>
+    <h2 class="h2">Plus petit qu'une carte bancaire.</h2>
+    <p class="lead">7 cm de haut : assez grand pour qu'on le remarque sur ton sac, assez petit pour disparaître dans ta poche.</p>
+    <div class="scale">
+      <svg viewBox="0 0 150 99" role="img" aria-label="Le Karimonaute (7 cm) à côté d'une carte bancaire (8,6 cm) : il est moins haut que la carte n'est large.">
+        <defs>
+          <linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b4b86"/><stop offset=".55" stop-color="#1d2a5c"/><stop offset="1" stop-color="#0e1638"/></linearGradient>
+          <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2e6a8"/><stop offset="1" stop-color="#b89c4e"/></linearGradient>
+        </defs>
+        <!-- règle 0 → 7 cm -->
+        <g stroke="rgba(169,184,224,.55)" stroke-width=".35">
+          <line x1="9" y1="12" x2="9" y2="82"/>
+          <line x1="7" y1="12" x2="11" y2="12"/><line x1="7.6" y1="22" x2="10.4" y2="22"/><line x1="7.6" y1="32" x2="10.4" y2="32"/><line x1="7" y1="47" x2="11" y2="47"/><line x1="7.6" y1="57" x2="10.4" y2="57"/><line x1="7.6" y1="67" x2="10.4" y2="67"/><line x1="7.6" y1="77" x2="10.4" y2="77"/><line x1="7" y1="82" x2="11" y2="82"/>
+        </g>
+        <text class="tick" x="5.6" y="13" text-anchor="end">7</text><text class="tick" x="5.6" y="83" text-anchor="end">0</text>
+        <image href="karimonaute.webp" x="14" y="12" width="43.93" height="70" preserveAspectRatio="xMidYMax meet"/>
+        <!-- carte bancaire 85,6 × 54 mm -->
+        <g transform="translate(62 28)">
+          <rect width="85.6" height="53.98" rx="3.2" fill="url(#cb)" stroke="rgba(255,255,255,.25)" stroke-width=".3"/>
+          <rect x="8" y="17" width="11" height="8.5" rx="1.4" fill="url(#chip)"/>
+          <text x="8" y="40" style="font:600 4.6px 'Inter',sans-serif;fill:rgba(238,242,255,.85);letter-spacing:.6px">•••• •••• •••• ••••</text>
+          <circle cx="71" cy="45" r="4.6" fill="rgba(233,236,142,.55)"/><circle cx="77" cy="45" r="4.6" fill="rgba(238,242,255,.35)"/>
+        </g>
+        <line x1="2" y1="82.2" x2="148" y2="82.2" stroke="rgba(169,184,224,.3)" stroke-width=".3"/>
+        <text class="lab" x="36" y="93" text-anchor="middle"><tspan class="big">Karimonaute</tspan> · 7 cm</text>
+        <text class="lab" x="104.8" y="93" text-anchor="middle"><tspan class="big">Carte bancaire</tspan> · 8,6 cm</text>
+      </svg>
+    </div>
+    <p class="scale-note">Dessin à l'échelle. L'anneau et le mousqueton s'ajoutent à ces 7 cm.</p>
+  </div>
+</section>
+
+<style>
 #inbox{background:rgba(2,6,23,.88)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
 .stand{position:relative;aspect-ratio:4/5;border-radius:28px;background:radial-gradient(70% 55% at 50% 42%,rgba(120,155,255,.28),rgba(10,20,56,0) 70%),linear-gradient(180deg,#0a1540,#050b26);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
 .stand img{width:62%;height:auto;filter:drop-shadow(0 30px 30px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(130,165,255,.3));animation:float 6s ease-in-out infinite}
 .stand::after{content:"";position:absolute;left:22%;right:22%;bottom:9%;height:18px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.65),rgba(0,0,0,0) 70%)}
 @keyframes float{50%{transform:translateY(-10px)}}
+.stand{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.stand.live{transition:transform .08s linear}
+.stand .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(40% 35% at var(--mx,50%) var(--my,30%),rgba(200,220,255,.22),rgba(200,220,255,0) 70%);opacity:0;transition:opacity .4s}
+.stand.live .glare{opacity:1}
+.stand .tip{position:absolute;bottom:14px;left:0;right:0;text-align:center;font:11px "Silkscreen",monospace;color:var(--soft);opacity:.7}
 .list{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px}
 .list li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;font-size:17px}
 .list li b{display:block;font-weight:600}
@@ -119,7 +174,7 @@ h1,h2,h3{margin:0;font-weight:600;text-wrap:balance}
 </style>
 <section class="band" id="inbox">
   <div class="wrap split">
-    <div class="stand"><img src="karimonaute.webp" alt="" width="507" height="808" loading="lazy"></div>
+    <div class="stand" id="stand"><img src="karimonaute.webp" alt="" width="507" height="808" loading="lazy"><div class="glare"></div><span class="tip">bouge ta souris dessus</span></div>
     <div>
       <p class="kicker">Dans la boîte</p>
       <h2 class="h2">Ton gardien de la nuit, prêt à partir.</h2>
@@ -145,6 +200,43 @@ h1,h2,h3{margin:0;font-weight:600;text-wrap:balance}
       <div class="fact"><span class="k">Prix</span><span class="v">12,90 €</span><p>Par porte-clés.</p></div>
       <div class="fact"><span class="k">Livraison</span><span class="v">Envoi postal · 3 €</span><p>Un seul forfait, quelle que soit la quantité.</p></div>
       <div class="fact"><span class="k">Paiement</span><span class="v">Virement ou espèces</span><p>On s'organise ensemble en message.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#how{background:rgba(2,6,23,.88);padding-top:0}
+.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;counter-reset:s}
+.steps li{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:20px 18px 20px 70px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:700 16px "Silkscreen",monospace;color:#14140a;background:linear-gradient(180deg,#f3f5b4,#d9dd6e);box-shadow:0 0 18px rgba(233,236,142,.35)}
+.steps b{display:block;font:600 19px/1.2 "Fraunces",serif}
+.steps span{display:block;margin-top:4px;color:var(--soft);font-size:15px}
+.trust{display:flex;align-items:center;gap:12px;margin:18px 0 0;padding:14px 18px;border-radius:18px;border:1px dashed rgba(233,236,142,.45);color:var(--ink);font-size:15px}
+.trust svg{flex:none;width:22px;height:22px;color:var(--bolt)}
+.faq{margin-top:40px;display:grid;gap:10px}
+.faq details{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:0 18px}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;font:600 17px "Fraunces",serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 24px "Inter";color:var(--bolt);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:focus-visible{outline:2px solid var(--bolt);outline-offset:4px;border-radius:8px}
+.faq p{margin:0 0 16px;color:var(--soft);font-size:15px}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <p class="kicker">Comment ça marche</p>
+    <h2 class="h2">Trois étapes, et il décolle vers chez toi.</h2>
+    <ol class="steps">
+      <li><b>Choisis ton pack</b><span>Pour toi, ou un deuxième à offrir : l'envoi reste à 3 € pour toute la commande.</span></li>
+      <li><b>Envoie le message</b><span>Le site prépare ta commande. Tu la copies et tu l'envoies en privé sur Instagram.</span></li>
+      <li><b>On confirme, il part</b><span>On s'organise pour le paiement (virement ou espèces), puis envoi postal.</span></li>
+    </ol>
+    <p class="trust"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6Z"/></svg>Tu ne paies rien sur ce site. Aucune carte demandée : on se parle d'abord, en vrai.</p>
+    <div class="faq">
+      <details><summary>Je peux en prendre plusieurs ?</summary><p>Oui, jusqu'à 20. L'envoi postal reste à 3 € pour toute la commande, donc plus tu en prends, moins chaque porte-clés te revient cher.</p></details>
+      <details><summary>C'est pour offrir, c'est possible ?</summary><p>Oui. Coche « C'est pour offrir » dans le formulaire : on le saura dans ton message. Tu peux aussi mettre directement l'adresse de la personne.</p></details>
+      <details><summary>Comment je paie ?</summary><p>Par virement ou en espèces, une fois qu'on s'est mis d'accord en message. Rien n'est payé sur le site.</p></details>
+      <details><summary>Il mesure combien, exactement ?</summary><p>7 cm de haut pour le personnage, sans compter l'anneau. Il a un mousqueton en métal pour s'accrocher en une seconde.</p></details>
     </div>
   </div>
 </section>
@@ -179,6 +271,22 @@ input:focus-visible{outline:2px solid var(--bolt);outline-offset:1px}
 .pay legend{font-size:14px;color:var(--soft);margin-bottom:8px;padding:0}
 .pay label{display:inline-flex;align-items:center;gap:8px;margin:0 18px 0 0;color:var(--ink);font-size:16px;cursor:pointer;min-height:44px}
 .pay input{width:20px;min-height:0;height:20px;accent-color:var(--bolt);margin:0}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:20px 0 4px}
+.pack{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:16px 6px 12px;border-radius:18px;border:1px solid var(--line);background:rgba(2,6,23,.45);color:var(--ink);font:inherit;cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.pack:hover{transform:translateY(-2px)}
+.pack:focus-visible{outline:2px solid var(--bolt);outline-offset:2px}
+.pack[aria-checked=true]{border-color:var(--bolt);background:rgba(233,236,142,.09);box-shadow:0 0 0 1px var(--bolt) inset,0 8px 30px rgba(233,236,142,.12)}
+.pack .n{font:700 15px "Silkscreen",monospace}
+.pack .w{font-size:12px;color:var(--soft);text-align:center;line-height:1.25;min-height:2.5em}
+.pack .t{font:600 20px "Fraunces",serif;margin-top:4px}
+.pack .u{font-size:11.5px;color:var(--soft);text-align:center}
+.pack .u b{color:var(--bolt);font-weight:600}
+.pack .tag{position:absolute;top:-10px;left:50%;transform:translateX(-50%);white-space:nowrap;font:10px "Silkscreen",monospace;color:#14140a;background:var(--bolt);border-radius:999px;padding:3px 8px}
+.gift{display:flex;align-items:center;gap:12px;margin:14px 0 0;padding:12px 14px;border-radius:14px;border:1px solid var(--line);color:var(--ink);cursor:pointer}
+.gift input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--bolt);flex:none}
+.gift b{display:block;font-weight:600;font-size:15px}
+.gift small{display:block;color:var(--soft);font-size:13px}
+@media(max-width:400px){.pack .w{display:none}.pack .t{font-size:18px}}
 </style>
 <section class="band" id="commander">
   <div class="wrap" style="text-align:center">
@@ -188,6 +296,7 @@ input:focus-visible{outline:2px solid var(--bolt);outline-offset:1px}
   <div class="order">
     <form id="form" novalidate>
       <div class="prod"><div class="th" role="img" aria-label="Karimonaute"></div><div><h3>KARIMONAUTE</h3><p>Porte-clés astronaute · mousqueton métal</p></div><div class="pu" id="pu"></div></div>
+      <div class="packs" id="packs" role="radiogroup" aria-label="Choisis ton pack"></div>
       <div class="row"><span>Quantité</span><div class="qty"><button type="button" id="minus" aria-label="Retirer un">−</button><output id="q" aria-live="polite">1</output><button type="button" id="plus" aria-label="Ajouter un">+</button></div></div>
       <div class="row sub"><span>Porte-clés</span><span id="st"></span></div>
       <div class="row sub"><span>Envoi postal</span><span id="ship"></span></div>
@@ -199,6 +308,7 @@ input:focus-visible{outline:2px solid var(--bolt);outline-offset:1px}
         <label><input type="radio" name="pay" value="Virement" checked> Virement</label>
         <label><input type="radio" name="pay" value="Espèces"> Espèces</label>
       </fieldset>
+      <label class="gift"><input type="checkbox" id="gift"><span><b>C'est pour offrir</b><small>On le saura dans ton message.</small></span></label>
       <button class="btn" type="submit">Commander · <span id="tot2"></span></button>
       <p class="note" id="err" role="alert"></p>
       <p class="note">Rien n'est payé ici : tu envoies ta commande en message sur Instagram, et on règle le paiement ensemble.</p>
@@ -219,6 +329,16 @@ footer{position:relative;padding:40px 18px calc(40px + env(safe-area-inset-botto
 footer b{font:700 14px "Silkscreen",monospace;color:var(--ink)}
 </style>
 <footer><b>KARIMONAUTE</b><br>Une question ? Écris à <span id="igFoot">Inspecteur Karim</span> sur Instagram.<br>Texture lunaire : NASA / LRO · Fait de nuit, avec soin.</footer>
+
+<style>
+#bar{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;width:min(calc(100% - 24px),520px);display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;padding:8px 8px 8px 10px;border-radius:22px;background:rgba(10,20,56,.78);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,.5);transform:translate(-50%,140%);opacity:0;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s;visibility:hidden}
+#bar.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+#bar .th{width:48px;height:48px;border-radius:14px;background:#0b1230 url(karimonaute.webp) no-repeat 50% 12%/72px auto}
+#bar b{display:block;font:700 13px "Silkscreen",monospace}
+#bar span{display:block;font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar .btn{min-height:46px;padding:0 20px;font-size:15px}
+</style>
+<div id="bar"><div class="th" aria-hidden="true"></div><div><b>KARIMONAUTE</b><span>12,90 € · envoi 3 €</span></div><a class="btn" href="#commander">Commander</a></div>
 
 <script>
 {
@@ -398,18 +518,43 @@ $('#feat').innerHTML=[['1 porte-clés Karimonaute','Astronaute ours, finition ma
 const igUrl=IG_HANDLE?`https://ig.me/m/${IG_HANDLE}`:'';
 if(igUrl){const f=$('#igFoot');f.outerHTML=`<a href="https://instagram.com/${IG_HANDLE}" target="_blank" rel="noopener" style="color:var(--ink)">@${IG_HANDLE}</a>`;$('#ig').href=igUrl;$('#ig').style.display='flex'}
 let q=1;const total=()=>q*PRICE+SHIPPING;
-const upd=()=>{$('#q').textContent=q;$('#pu').textContent=eur(PRICE);$('#st').textContent=`${q} × ${eur(PRICE)}`;$('#ship').textContent=eur(SHIPPING);$('#tot').textContent=eur(total());$('#tot2').textContent=eur(total())};upd();
+/* packs : l'envoi est un forfait, donc chaque porte-clés en plus fait baisser le prix livré par pièce */
+const PACKS=[[1,'Solo','Pour toi',''],[2,'Duo','Un pour toi, un à offrir','Idée cadeau'],[3,'Trio','Pour toute la bande','']];
+$('#packs').innerHTML=PACKS.map(([n,name,who,tag])=>{const t=n*PRICE+SHIPPING;
+  return `<button type="button" class="pack" role="radio" data-n="${n}">${tag?`<span class="tag">${tag}</span>`:''}<span class="n">${name}</span><span class="w">${who}</span><span class="t">${eur(t)}</span><span class="u">${n>1?`<b>${eur(t/n)}</b> pièce livrée`:'envoi compris'}</span></button>`}).join('');
+const packEls=[...document.querySelectorAll('.pack')];
+packEls.forEach(b=>b.addEventListener('click',()=>{q=+b.dataset.n;upd()}));
+$('#packs').addEventListener('keydown',e=>{const i=packEls.findIndex(b=>+b.dataset.n===q);let j=-1;if(e.key==='ArrowRight'||e.key==='ArrowDown')j=Math.min(packEls.length-1,i+1);if(e.key==='ArrowLeft'||e.key==='ArrowUp')j=Math.max(0,i<0?0:i-1);if(j>=0){e.preventDefault();packEls[j].click();packEls[j].focus()}});
+const upd=()=>{packEls.forEach(b=>{const on=+b.dataset.n===q;b.setAttribute('aria-checked',on);b.tabIndex=on||(q>3&&b===packEls[0])?0:-1});$('#q').textContent=q;$('#pu').textContent=eur(PRICE);$('#st').textContent=`${q} × ${eur(PRICE)}`;$('#ship').textContent=eur(SHIPPING);$('#tot').textContent=eur(total());$('#tot2').textContent=eur(total())};upd();
 $('#minus').onclick=()=>{q=Math.max(1,q-1);upd()};$('#plus').onclick=()=>{q=Math.min(20,q+1);upd()};
 const copyMsg=async()=>{try{await navigator.clipboard.writeText($('#msg').textContent);$('#copy').textContent='Copié ✓';return true}catch(_){const r=document.createRange();r.selectNodeContents($('#msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('#copy').textContent='Sélectionné, copie-le';return false}};
 $('#form').addEventListener('submit',e=>{e.preventDefault();const v=id=>$(id).value.trim(),n=v('#nom'),a=v('#adr'),cp=v('#cp'),vi=v('#ville'),pay=document.querySelector('input[name=pay]:checked').value;
   if(!n||!a||!vi){$('#err').textContent='Ajoute ton nom et ton adresse complète.';return}
   if(!/^\d{5}$/.test(cp)){$('#err').textContent='Le code postal doit faire 5 chiffres.';return}$('#err').textContent='';
-  const msg=`Salam ! Je voudrais commander ${q} Karimonaute${q>1?'s':''}.\n${q} × ${eur(PRICE)} + envoi ${eur(SHIPPING)} = ${eur(total())}\nPaiement : ${pay}\n\nAdresse d'envoi :\n${n}\n${a}\n${cp} ${vi}`;
+  const gift=$('#gift').checked?'\nC\'est pour offrir 🎁':'';
+  const msg=`Salam ! Je voudrais commander ${q} Karimonaute${q>1?'s':''}.\n${q} × ${eur(PRICE)} + envoi ${eur(SHIPPING)} = ${eur(total())}\nPaiement : ${pay}${gift}\n\nAdresse d'envoi :\n${n}\n${a}\n${cp} ${vi}`;
   $('#msg').textContent=msg;$('#doneTxt').textContent=`Copie ce message et envoie-le en message privé à ${IG_HANDLE?'@'+IG_HANDLE:IG_NAME} sur Instagram pour confirmer ta commande.`;
   $('#form').style.display='none';$('#done').style.display='block';$('#done').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})});
 $('#copy').onclick=copyMsg;
 $('#ig').addEventListener('click',()=>{copyMsg()});
 $('#back').onclick=()=>{$('#form').style.display='block';$('#done').style.display='none';$('#copy').textContent='Copier le message'};
+
+/* ======== barre d'achat : visible après l'intro, cachée près du formulaire ======== */
+const bar=$('#bar'),seen=new Map();
+const barIO=new IntersectionObserver(es=>{es.forEach(e=>seen.set(e.target,e.isIntersecting));
+  const introGone=!seen.get(stage),nearForm=seen.get($('#commander'))||seen.get($('footer'));bar.classList.toggle('on',introGone&&!nearForm)},{rootMargin:'0px 0px -15% 0px'});
+[stage,$('#commander'),$('footer')].forEach(el=>barIO.observe(el));
+
+/* ======== porte-clés qui se penche en 3D sous la souris ======== */
+const st=$('#stand'),fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+st.querySelector('.tip').textContent=fine?'bouge ta souris dessus':'touche-le';
+if(!reduce){
+  const tilt=e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    st.classList.add('live');st.style.setProperty('--ry',((x-.5)*16).toFixed(2)+'deg');st.style.setProperty('--rx',((.5-y)*12).toFixed(2)+'deg');
+    st.style.setProperty('--mx',(x*100).toFixed(1)+'%');st.style.setProperty('--my',(y*100).toFixed(1)+'%')};
+  const rest=()=>{st.classList.remove('live');st.style.setProperty('--rx','0deg');st.style.setProperty('--ry','0deg')};
+  st.addEventListener('pointermove',tilt);st.addEventListener('pointerleave',rest);st.addEventListener('pointercancel',rest);st.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')rest()});
+}
 }
 </script>
 </body>
